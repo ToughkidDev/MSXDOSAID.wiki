@@ -100,6 +100,14 @@ EDIT  (f2): 메모리에 값을 입력합니다.
 아래 영상은 카트릿지 슬롯에 '메탈기어2'를 삽입한 후 
 카트릿지 슬롯 메모리에 직접 억세스하여 뱅크체인지하는 영상입니다. 
  
+SAVp#1 (f3): PAGE 1 (4000h~7fffh)의 활성화된 슬롯 메모리를 덤프 세이브합니다. 
+세이브파일은 루트디렉토리에 PAGE-1.BIN 으로 저장됩니다. 
+
+SAVp#2 (f4): PAGE 2 (8000h~cfffh)의 활성화된 슬롯 메모리를 덤프 세이브합니다. 
+세이브파일은 루트디렉토리에 PAGE-2.BIN 으로 저장됩니다. 
+
+사용 예 (YOUTUBE LINK): 
+https://youtu.be/M7zjI2TsKjw
 
 
 만일 카트릿지 슬롯에 '럭셔리박스'가 장착되어 있다면,
@@ -137,6 +145,8 @@ mdaMon.com으로 모니터링 후  최종적으로 실행하는 모습을 담은
 옵션 - 럭셔리박스 장착시 추가 기능 지원
 
 
-사용하시고 궁금하신 사항은 게시판을 통해 부탁드리겠습니다. 
-그럼. . .  즐 MSX하세요. . .~~~~~~
+----사용 예 (YOUTUBE Links)
 
+MSX Cartridge(USAS) Monitoring -  https://youtu.be/CgguQLj0Am4
+Guardic Power Cheat - https://youtu.be/Gtm_kiY2OwE
+Salamander Invincible Cheat - https://youtu.be/lReDUVjKo1I
