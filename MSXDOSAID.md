@@ -132,7 +132,7 @@ https://youtu.be/M7zjI2TsKjw
 **EXIT  (f10)**: DOS로 돌아갑니다. 
 
 
-**[SHIFT]+[CTRL]+[DEL] **: 현재 MDAMON으로 셋팅한 환경을 그대로 유지한 상태로 웜부팅합니다.  
+** [SHIFT]+[CTRL]+[DEL] : 현재 MDAMON으로 셋팅한 환경을 그대로 유지한 상태로 웜부팅합니다.  
 
 마지막으로 아래는 같이 포함된 바이너리 로더인 ldUx.com으로 롬파일을 럭셔리박스에 업로드한 후 
 mdaMon.com으로 모니터링 후  최종적으로 실행하는 모습을 담은 영상입니다.  
